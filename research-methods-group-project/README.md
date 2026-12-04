@@ -36,11 +36,14 @@ Choose an **empirical** article published in **2024 or later** from one of:
 
 ## Topic direction for this group
 
-We are prioritizing topics that feel **social**, **discussable**, and **relevant for ages ~22–25** (identity, belonging, platforms, loneliness, activism, fairness at work)—not dry strategy-only papers.
+Social and discussable for ages ~22–25, but still in the **formal AMJ/ASQ/SMJ strategy–OB register** of the Tongji syllabus (not creator-economy / YouTube-style topics).
 
-See:
+**Locked choice:** workplace loneliness & self-narrative change → Petriglieri & Sheprow (AMJ 2025). See [`final-topic-choice.md`](./final-topic-choice.md).
 
-- [`five-topic-ideas.md`](./five-topic-ideas.md) — **5 topic ideas**, each with one matching 2024+ empirical article
-- [`topic-and-article-recommendation.md`](./topic-and-article-recommendation.md) — deeper notes + ranked shortlist
+Also see:
+
+- [`final-topic-choice.md`](./final-topic-choice.md) — syllabus-aware final pick + rationale
+- [`five-topic-ideas.md`](./five-topic-ideas.md) — earlier shortlist (YouTube option discarded)
+- [`topic-and-article-recommendation.md`](./topic-and-article-recommendation.md) — deeper notes
 - [`reading-summary-template.md`](./reading-summary-template.md) — worksheet for the selected paper
 - [`research-proposal-outline.md`](./research-proposal-outline.md) — outline aligned with the PPT
