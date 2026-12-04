@@ -40,6 +40,7 @@ We are prioritizing topics that feel **social**, **discussable**, and **relevant
 
 See:
 
-- [`topic-and-article-recommendation.md`](./topic-and-article-recommendation.md) — recommended topic + ranked shortlist
+- [`five-topic-ideas.md`](./five-topic-ideas.md) — **5 topic ideas**, each with one matching 2024+ empirical article
+- [`topic-and-article-recommendation.md`](./topic-and-article-recommendation.md) — deeper notes + ranked shortlist
 - [`reading-summary-template.md`](./reading-summary-template.md) — worksheet for the selected paper
 - [`research-proposal-outline.md`](./research-proposal-outline.md) — outline aligned with the PPT
