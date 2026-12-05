@@ -43,6 +43,7 @@ Social and discussable for ages ~22–25, but still in the **formal AMJ/ASQ/SMJ 
 Also see:
 
 - [`final-topic-choice.md`](./final-topic-choice.md) — syllabus-aware final pick + rationale
+- [`five-more-topic-ideas.md`](./five-more-topic-ideas.md) — **round-2 shortlist** (5 new ideas)
 - [`five-topic-ideas.md`](./five-topic-ideas.md) — earlier shortlist (YouTube option discarded)
 - [`topic-and-article-recommendation.md`](./topic-and-article-recommendation.md) — deeper notes
 - [`reading-summary-template.md`](./reading-summary-template.md) — worksheet for the selected paper
