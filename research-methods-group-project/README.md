@@ -42,6 +42,8 @@ Social and discussable for ages ~22–25, but still in the **formal AMJ/ASQ/SMJ 
 
 Also see:
 
+- [`course-materials/`](./course-materials/) — uploaded syllabus + assignment PPT
+- [`papers/`](./papers/) — DOI / library access links for shortlisted articles (**full copyrighted PDFs are not stored** in this public repo)
 - [`final-topic-choice.md`](./final-topic-choice.md) — syllabus-aware final pick + rationale
 - [`five-more-topic-ideas.md`](./five-more-topic-ideas.md) — **round-2 shortlist** (5 new ideas)
 - [`five-topic-ideas.md`](./five-topic-ideas.md) — earlier shortlist (YouTube option discarded)
