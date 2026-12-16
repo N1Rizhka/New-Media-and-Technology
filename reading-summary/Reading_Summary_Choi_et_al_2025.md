@@ -10,6 +10,8 @@
 
 In 2016, AlphaGo beat Lee Sedol, one of the best Go players in the world. In February 2017, the first free AI Go program that was stronger than any human (Leela) became available to everyone. Choi and colleagues use this moment to ask whether human experts can *learn* from AI, not just use it as a tool. Go is a good setting because AI is banned during professional matches: if players play better after 2017, the improvement must come from what they learned, not from help during the game.
 
+The theoretical starting point is **bounded rationality** (Simon): people cannot consider every possible option, so they stop searching once they find a solution that is "good enough". Go is an extreme example, because there are more possible board positions than atoms in the universe, and even the best players rely on habits and rules of thumb. The authors argue that AI can show humans better options they would never have found by themselves, which widens their search and improves their decisions. They also draw on the **information-processing view** of organizations: AI acts as an outside source of information that reduces uncertainty in decision-making.
+
 The authors collected 24,973 professional games played from 2015 to 2019 by 1,241 players (749,190 moves). They used the AI program Leela Zero to score every move: move quality is the difference between the winning probability of the player's move and the winning probability of the AI's best move. The final sample has 46,454 player-game observations.
 
 The main findings are:
@@ -33,6 +35,15 @@ The paper asks two questions (Section 2.3):
 In the terms of the course, the first question is **explanatory** ("does X cause Y, and through what mechanism?"), and the second is about **moderation** (for whom is the effect stronger?). The authors also add a third, implicit question about **boundary conditions**: in which part of the decision process (early vs. late moves, high vs. low uncertainty) does AI help most.
 
 The unit of analysis is the **player in a game** (player-game level), and the dependent variable is measured at the same level, so the level of theory and the level of measurement match. The course warns that a mismatch is a common reason for rejection, and this paper avoids it.
+
+In class we learned a simple checklist for a good research question: it should be **interesting**, **feasible**, of the **right scope** and **measurable**. This paper passes all four tests:
+
+- It is **interesting**, because almost every organization is currently asking how people and AI should work together.
+- It is **feasible**, because the games are publicly archived and the AI is free, so the authors did not need access to a company or to private data.
+- It has the **right scope**: it does not ask "does AI make people smarter in general?", but focuses on one clear group (professional Go players), one clear event (the 2017 release) and one clear outcome (move quality).
+- It is **measurable**, because every move can be scored by the AI, which turns a vague concept, "decision quality", into a number.
+
+This shows how much of a paper's value is decided before any data is analysed: a narrow, measurable question in a well-chosen setting makes the rest of the design possible.
 
 One weakness: the authors state *research questions* rather than formal hypotheses, even though they build arguments (algorithmic aversion, vintage-specific human capital) that clearly predict a direction ("younger players benefit more"). Turning these into explicit hypotheses would have made the study easier to **falsify** in Popper's sense.
 
@@ -62,6 +73,16 @@ How large are these contributions? The **what** and **who/where/when** parts are
 
 **It joins an ongoing conversation in the same journal.** It extends an *SMJ* paper (Gaessler & Piezunka) and responds to it directly, which editors value.
 
+**It passes the editors' seven questions.** In Session 2 we learned the questions reviewers ask about any manuscript, and this paper has a good answer to each:
+
+- *What's new?* AI as a teacher of experts who are already the best in the world.
+- *So what?* Firms spend heavily on AI tools, and this shows they may also be training tools.
+- *Why so?* Bounded rationality: AI widens the search for better options.
+- *Well done?* A natural experiment, fixed effects and a falsification test.
+- *Done well?* The writing is clear, with simple figures and a clearly explained main measure.
+- *Why now?* Generative AI tools appeared in workplaces at the time of publication.
+- *Who cares?* Managers, HR departments, educators and policymakers.
+
 **The authors anticipated reviewers' objections.** They include an event study with leads and lags, several placebo-style checks, alternative definitions of the main variables, and a falsification test with an older, weaker program. This matches the course's checklist of "common problems in manuscripts": they addressed most of them before submission.
 
 ## 4. What are the strengths of this paper?
@@ -77,6 +98,10 @@ How large are these contributions? The **what** and **who/where/when** parts are
 - **Move Match.** Players increasingly played the AI's top move. The effect gets smaller as the set of AI suggestions widens (0.031 for the top 1, 0.025 for the top 3, 0.018 for the top 5), which fits learning the single best move.
 - **A falsification test with Crazy Stone.** An earlier, weaker Go program released in 2015 produced no improvement. In Popper's sense, the theory made a risky prediction ("only a program stronger than humans should help") that could have failed, and it survived.
 - **A country comparison.** Players from China and Korea, where interest in AlphaGo was high, improved more than players from Japan, where exposure was low.
+
+**The same "measuring instrument" for every year.** One threat to internal validity we learned is **instrumentation**: if the way an outcome is measured changes over time, the measure can show a change that did not really happen. The authors avoid this by scoring *all* games, from 2015 to 2019, with the same version of Leela Zero (May 2020). Games from before and after the release are judged by exactly the same standard, so the improvement cannot come from a change in the measure.
+
+**More than one outcome, and effects across the whole distribution.** The authors do not rely only on move quality. They also look at errors, critical mistakes and, most importantly, **winning**, which is the real outcome for a professional and does not depend on the AI's scoring. They also use a **change-in-changes** method to estimate the effect at each skill level (quantile effects) instead of reporting only one average. This shows that the average does not hide a situation where only one group improves: the gains appear at every level and are largest for the weakest players. This answers a question an average effect cannot answer: *who* benefits.
 
 **Many robustness checks.** Results hold with the mean instead of the median age cutoff, with three age groups, with monthly instead of quarterly fixed effects, and with different definitions of the "opening" (first 15 to 60 moves).
 
@@ -116,7 +141,13 @@ Move quality is defined as closeness to the AI's best move, measured by **Leela 
 
 The mechanism analysis (Table 5) uses the **Baron and Kenny (1986)** three-step approach and the **Sobel test**. In Session 3 we learned that Sobel assumes a normal distribution for the indirect effect (a × b) and that **bootstrap confidence intervals** are now the preferred test. In addition, the mediators (move quality, errors, critical mistakes) and the outcome (winning) are all measured from the **same game**, and move quality is built from winning probabilities. The mediator and the outcome are therefore partly the same thing, which makes the mediation result less informative than it looks.
 
-### f) External validity: from Go to management
+### f) Sampling and reliability of the measure
+
+In Session 3 we learned to define the **population**, the **sampling frame** and the **sample**, and to ask who is left out. The population here is professional Go players, but the sampling frame is **major games** in the Go4Go database, and players without age or ranking information in Go Ratings drop out of the analysis. Major games involve the best and most active players, so lower-ranked professionals and players who play less often are under-represented. Players can also leave the sample over time (**attrition**). If the players who stopped appearing after 2017 were those who did not adapt to AI, the remaining players would look better than the full population really is. A simple table comparing players who stayed with players who left would address this.
+
+There is also a question of **reliability**. Every move is scored by one AI program. A different strong program (for example KataGo) might rank moves differently, especially in the opening, where several moves can be almost equally good. Scoring a random subsample of games with a second engine, and reporting how closely the two scores agree, would show that the measure is reliable and not specific to one program.
+
+### g) External validity: from Go to management
 
 Go has fixed rules, a clear winner, and immediate, objective feedback from the AI on every move. Most management decisions have none of these: the "best move" is unknown and outcomes arrive years later. Under Whetten's "who, where, when", the findings are strongest for **rule-based, high-feedback tasks** (chess, some medical diagnosis, coding). The authors acknowledge this, but the managerial section (HR, investor relations, fighter pilots) generalizes further than the evidence allows. The course calls this **over-interpreting findings**.
 
@@ -127,6 +158,7 @@ Go has fixed rules, a clear winner, and immediate, objective feedback from the A
 3. Test for **opening memorization**: check whether improvement appears in *new* positions that the AI never showed in common openings.
 4. Use **bootstrap confidence intervals** for indirect effects.
 5. Add an **event-study comparison around the AlphaGo Master online games** (December 2016–January 2017) to separate learning from watching AI games from learning from using AI tools.
+6. Score a subsample of games with a **second AI engine** to check reliability, and compare players who stayed in the sample with those who left to check for **attrition bias**.
 
 ---
 
@@ -146,6 +178,16 @@ Based on the readings from Session 2, I think a good theory has five qualities.
 
 **Applying this to the Choi et al. paper:** the study is very strong on **what**, **who/where/when** and **falsifiability**. The Crazy Stone test is a clear risky prediction that could have failed and did not. It is also both **interesting** and **important**. Its weakest point is the **why**. The paper builds on algorithmic aversion and vintage-specific human capital but does not measure either, does not separate them, and does not explain *what exactly* players learn from AI (general judgment or specific opening sequences). In Weick's terms, it is good *theorizing* in progress rather than a finished theory. In my opinion, this is acceptable for a first study of a new phenomenon, but the next step should be to measure the mechanism directly.
 
+Following Sutton and Staw, I also notice that much of the paper's "theory" section is a **literature review** of AI research, followed by research questions. The figures and tables are excellent, but they show *that* young players improved, not *why*. The story about algorithmic aversion and vintage human capital is plausible, but other stories fit the same data. For example, young players simply have more free time to study, or they are still building their opening repertoire and so are more open to new openings. A stronger theory would say which story it believes and what result would prove it wrong. For example: "If algorithmic aversion is the reason, then older players who publicly praised AI should improve as much as young players." That kind of prediction would make the theory falsifiable.
+
+On **parsimony**, the paper does well: one simple idea (AI widens a bounded search) explains the main result, the larger effect in the opening (where the search is widest) and the larger gains for weaker players (who had the narrowest search). Explaining three findings with one mechanism is exactly what parsimony means.
+
+Overall, this paper taught me that a good theory and a good design support each other. Clean data from a natural experiment made the "what" convincing, but only theory can make the "why" convincing. For my own future research, I take three lessons from this paper:
+
+- choose a setting where the outcome can be measured objectively;
+- state hypotheses that could be proven wrong;
+- measure the mechanism directly instead of using a proxy such as age.
+
 ---
 
 ## References
@@ -155,6 +197,7 @@ Based on the readings from Session 2, I think a good theory has five qualities.
 - Davis, M. S. (1971). That's interesting! *Philosophy of the Social Sciences*, 1, 309–344.
 - DiMaggio, P. J. (1995). Comments on "What theory is not." *Administrative Science Quarterly*, 40(3), 391–397.
 - Gaessler, F., & Piezunka, H. (2023). Training with AI: Evidence from chess computers. *Strategic Management Journal*, 44(11), 2724–2750.
+- Simon, H. A. (1955). A behavioral model of rational choice. *The Quarterly Journal of Economics*, 69(1), 99–118.
 - Sutton, R. I., & Staw, B. M. (1995). What theory is not. *Administrative Science Quarterly*, 40(3), 371–384.
 - Tihanyi, L. (2020). From "that's interesting" to "that's important." *Academy of Management Journal*, 63(2), 329–331.
 - Weick, K. E. (1995). What theory is not, theorizing is. *Administrative Science Quarterly*, 40(3), 385–390.
