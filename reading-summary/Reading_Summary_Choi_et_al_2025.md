@@ -160,6 +160,16 @@ Go has fixed rules, a clear winner, and immediate, objective feedback from the A
 5. Add an **event-study comparison around the AlphaGo Master online games** (December 2016–January 2017) to separate learning from watching AI games from learning from using AI tools.
 6. Score a subsample of games with a **second AI engine** to check reliability, and compare players who stayed in the sample with those who left to check for **attrition bias**.
 
+### Related research: what similar studies found
+
+Two other studies help show how this research could have been stronger.
+
+**Shin, Kim, van Opheusden and Griffiths (2023, *PNAS*)** studied almost the same question with Go data. They analysed 5.8 million moves by professional players from 1950 to 2021 and scored them with a superhuman AI. Like Choi et al., they found that human decisions improved clearly after superhuman AI appeared in 2016. Their important addition is a measure of **novelty**: they checked whether a move had ever been played before in that position. They found that players made more new, never-seen moves after AI appeared, and that these new moves were linked to better decisions. This speaks directly to my concern about construct validity. If players were only memorizing AI openings, we would expect *less* novelty, not more. Choi et al. could have used a similar novelty measure to show that players learned to *think* differently, not only to copy.
+
+**Brynjolfsson, Li and Raymond (2025, *Quarterly Journal of Economics*)** studied 5,179 customer-support agents in a real company that introduced a generative-AI assistant. The tool was rolled out to different teams at **different times** (a staggered rollout), so agents who did not yet have the tool were a natural **control group**, which the Go study lacks. Productivity rose by about 14% on average, by about 34% for new and less-skilled agents, and very little for the most experienced ones. Agents who had used the tool also kept performing better during periods when it was not working, which suggests they had *learned* from it. These results support Choi et al.'s main message (AI can teach, and less-skilled people gain most) in an ordinary workplace, which answers part of my concern about external validity. The design also shows what the Go study could have done better: a **staggered DiD with a clean control group**, and a **measured treatment** (actual access to the tool) instead of a proxy such as age.
+
+Together, these studies suggest the main finding is not unique to Go. They also show that measuring novelty and measuring actual AI use would have made Choi et al.'s explanation of *why* much more convincing.
+
 ---
 
 ## 5. In your opinion, what makes a good theory?
@@ -193,10 +203,12 @@ Overall, this paper taught me that a good theory and a good design support each 
 ## References
 
 - Baron, R. M., & Kenny, D. A. (1986). The moderator–mediator variable distinction in social psychological research. *Journal of Personality and Social Psychology*, 51(6), 1173–1182.
+- Brynjolfsson, E., Li, D., & Raymond, L. (2025). Generative AI at work. *The Quarterly Journal of Economics*, 140(2), 889–942.
 - Choi, S., Kang, H., Kim, N., & Kim, J. (2025). How does artificial intelligence improve human decision-making? Evidence from the AI-powered Go program. *Strategic Management Journal*, 46(6), 1523–1554.
 - Davis, M. S. (1971). That's interesting! *Philosophy of the Social Sciences*, 1, 309–344.
 - DiMaggio, P. J. (1995). Comments on "What theory is not." *Administrative Science Quarterly*, 40(3), 391–397.
 - Gaessler, F., & Piezunka, H. (2023). Training with AI: Evidence from chess computers. *Strategic Management Journal*, 44(11), 2724–2750.
+- Shin, M., Kim, J., van Opheusden, B., & Griffiths, T. L. (2023). Superhuman artificial intelligence can improve human decision-making by increasing novelty. *Proceedings of the National Academy of Sciences*, 120(12), e2214840120.
 - Simon, H. A. (1955). A behavioral model of rational choice. *The Quarterly Journal of Economics*, 69(1), 99–118.
 - Sutton, R. I., & Staw, B. M. (1995). What theory is not. *Administrative Science Quarterly*, 40(3), 371–384.
 - Tihanyi, L. (2020). From "that's interesting" to "that's important." *Academy of Management Journal*, 63(2), 329–331.
